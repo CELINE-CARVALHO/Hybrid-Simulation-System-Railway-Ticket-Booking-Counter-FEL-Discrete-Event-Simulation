@@ -16,7 +16,7 @@ Built with Python and deployed as a browser-based app using Streamlit.
 
 ---
 
-## 📸 LINK
+## 📸 APPLICATION LINK
 
 
 [LINK](https://e5aqkiet4gesfmewtppjdb.streamlit.app/)
