@@ -16,11 +16,10 @@ Built with Python and deployed as a browser-based app using Streamlit.
 
 ---
 
-## 📸 Screenshots
+## 📸 LINK
 
-| Station Animation | Live Charts |
-|---|---|
-| ![Station](docs/station.png) | ![Charts](docs/charts.png) |
+
+[LINK](https://e5aqkiet4gesfmewtppjdb.streamlit.app/)
 
 ---
 
